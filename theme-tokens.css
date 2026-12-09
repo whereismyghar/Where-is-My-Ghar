@@ -1,6 +1,6 @@
 :root {
   color-scheme: light;
-  --wimg-page: #f4f8f6;
+  --wimg-page: #ffffff;
   --wimg-surface: #ffffff;
   --wimg-surface-muted: #f1f5f9;
   --wimg-icon-tint: #d1fae5;
@@ -20,6 +20,13 @@
   --wimg-overlay-solid: #020617;
   --wimg-glass-surface: rgb(255 255 255 / 82%);
   --wimg-glass-border: rgb(255 255 255 / 30%);
+  --wimg-card-radius: 8px;
+  --wimg-card-shadow: 0 1px 3px rgba(15, 23, 42, 0.08), 0 4px 10px rgba(15, 23, 42, 0.06);
+  --wimg-control-radius: 6px;
+  --wimg-action-radius: var(--wimg-control-radius);
+  --wimg-pill-radius: 9999px;
+  --wimg-image-radius: var(--wimg-control-radius);
+  --wimg-badge-radius: var(--wimg-control-radius);
 }
 
 :root.dark,
@@ -45,6 +52,7 @@
   --wimg-overlay-solid: #020617;
   --wimg-glass-surface: rgb(15 23 42 / 82%);
   --wimg-glass-border: rgb(255 255 255 / 12%);
+  --wimg-card-shadow: 0 1px 3px rgba(0, 0, 0, 0.24), 0 1px 2px rgba(0, 0, 0, 0.16);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -70,5 +78,6 @@
     --wimg-overlay-solid: #020617;
     --wimg-glass-surface: rgb(15 23 42 / 82%);
     --wimg-glass-border: rgb(255 255 255 / 12%);
+    --wimg-card-shadow: 0 1px 3px rgba(0, 0, 0, 0.24), 0 1px 2px rgba(0, 0, 0, 0.16);
   }
 }

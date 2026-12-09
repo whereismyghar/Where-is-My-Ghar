@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <meta name="theme-color" content="#f4f8f6" />
+    <meta name="theme-color" content="#ffffff" />
     <link rel="stylesheet" href="/theme-tokens.css" />
     <link rel="stylesheet" href="/safe-area.css" />
     <script src="/i18n-runtime.js"></script>
@@ -31,9 +31,9 @@
         margin-block: auto;
         padding: 36px 32px;
         border: 1px solid var(--wimg-border);
-        border-radius: 16px;
+        border-radius: var(--wimg-card-radius);
         background: var(--wimg-surface);
-        box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+        box-shadow: var(--wimg-card-shadow);
         text-align: center;
       }
       .icon {
@@ -58,7 +58,7 @@
         align-items: center;
         justify-content: center;
         border: 0;
-        border-radius: 12px;
+        border-radius: var(--wimg-action-radius);
         color: white;
         background: linear-gradient(135deg, var(--wimg-primary) 0%, var(--wimg-primary-strong) 100%);
         box-shadow: 0 6px 0 #032f27, 0 12px 22px rgba(5,64,53,.24);
@@ -97,7 +97,7 @@
         const updateThemeColor = () => {
           const dark = theme === 'dark'
             || (theme === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);
-          themeColor?.setAttribute('content', dark ? '#020617' : '#f4f8f6');
+          themeColor?.setAttribute('content', dark ? '#020617' : '#ffffff');
         };
         updateThemeColor();
         window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', updateThemeColor);

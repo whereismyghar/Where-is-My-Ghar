@@ -1,5 +1,5 @@
-const CACHE_NAME = 'wimg-v30';
-const STATIC_ASSETS = ['/', '/index.html', '/app-logo.webp', '/manifest-brand.json', '/safe-area.css', '/theme-tokens.css', '/i18n-runtime.js', '/precache-manifest.json'];
+const CACHE_NAME = 'wimg-v68';
+const STATIC_ASSETS = ['/', '/index.html', '/splash-screen-icon.png?v=8', '/splash-branding.png?v=1', '/app-logo.webp?v=4', '/favicon.png?v=6', '/apple-touch-icon.png?v=4', '/where-is-my-ghar-icon-512.png?v=5', '/web-app-shortcut-192.png?v=5', '/web-app-shortcut-512.png?v=5', '/manifest-brand.json', '/safe-area.css', '/theme-tokens.css', '/i18n-runtime.js', '/legal.css', '/legal-language.js', '/privacy-policy/index.html', '/terms-of-use/index.html', '/delete-account/index.html', '/precache-manifest.json'];
 
 async function precacheAppAssets() {
   const response = await fetch('/precache-manifest.json', { cache: 'no-store' });
