@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.whereismyghar.app",
+      "sha256_cert_fingerprints": [
+        "64:0E:3A:9C:F4:C1:D2:C0:9D:77:80:C8:BF:DD:57:E2:89:02:1B:1A:96:94:D7:7D:C1:D8:85:BD:33:1F:A5:15"
+      ]
+    }
+  }
+]

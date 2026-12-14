@@ -1,7 +1,7 @@
 {
   "name": "Where Is My Ghar",
   "short_name": "Where Is My Ghar",
-  "description": "Find rental rooms, hostels, and flats across India. Direct owner, zero brokerage.",
+  "description": "Find rental rooms, hostels, and flats across India.",
   "id": "/",
   "start_url": "/",
   "display": "standalone",
