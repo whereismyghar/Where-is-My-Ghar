@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/web-8hFUdRUP.js","assets/index-_epNTC-V.js","assets/react-vendor-DyEBtZqm.js","assets/supabase-vendor-M9zECEaR.js","assets/index-HGi4izF4.css"])))=>i.map(i=>d[i]);
+import{_ as o}from"./supabase-vendor-M9zECEaR.js";import{a2 as r}from"./index-_epNTC-V.js";import"./react-vendor-DyEBtZqm.js";const a=r("NativeGeocoder",{web:()=>o(()=>import("./web-8hFUdRUP.js"),__vite__mapDeps([0,1,2,3,4])).then(e=>new e.NativeGeocoderWeb)});export{a as NativeGeocoder};
